@@ -18,7 +18,7 @@ Independent computational research investigating transcriptional heterogeneity i
 
 **Technologies:** R · Python · Seurat · edgeR · AnnData · scVI · inVAE · PyTorch · Quarto
 
-[View rendered research reports](https://nagajani-nagakumaran.github.io/Breast-Cancer-Spatial-Transcriptomics/)
+[View rendered research reports](https://nagajani-nagakumaran.github.io/Breast-Cancer-Transcriptomics/)
 
 ### Machine Learning for Green Silver Nanoparticle Synthesis
 
