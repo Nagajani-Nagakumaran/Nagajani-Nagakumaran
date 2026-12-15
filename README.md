@@ -3,8 +3,6 @@
 
 **Biomedical Engineering · Computational Biology · Machine Learning**
 
-Biomedical engineer with an MSc in Biomaterials and Tissue Engineering from University College London (UCL) and a BEng in Biomedical Engineering from Queen Mary University of London (QMUL).
-
 My research focuses on applying machine learning and statistical modelling to biological data, with particular interests in computational cancer biology, transcriptional heterogeneity and model generalisability. Alongside research, I develop full-stack software applications and reproducible computational workflows.
 
 ## Projects
